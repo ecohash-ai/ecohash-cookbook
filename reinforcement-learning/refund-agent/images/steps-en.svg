@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="184" viewBox="0 0 1120 184" role="img" aria-label="Save the adapter, register the model, deploy an endpoint, and call the API">
+<defs><linearGradient id="bg" x2="1" y2="0.2"><stop stop-color="#f5f1ff"/><stop offset="1" stop-color="#eff9ff"/></linearGradient></defs>
+<rect width="1120" height="184" rx="26" fill="url(#bg)"/>
+<g fill="none" stroke="#683ad8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M111 42h23l7 7h28v36h-58zM111 55h58M139 63v14m-6-6 6 6 6-6"/>
+<path d="m420 36 31 15-31 14-31-14zM389 63l31 14 31-14m-62 12 31 14 31-14"/>
+<rect x="673" y="39" width="54" height="49" rx="8"/><path d="m695 55 14 9-14 9z"/>
+<path d="M962 39h38q8 0 8 8v26q0 8-8 8h-21l-15 11V81h-2q-8 0-8-8V47q0-8 8-8zM968 60h1m11 0h1m11 0h1"/>
+<path stroke="#ac98e8" d="M246 88h62l-8-8m8 8-8 8M526 88h62l-8-8m8 8-8 8M806 88h62l-8-8m8 8-8 8"/>
+</g>
+<g text-anchor="middle" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="23" fill="#271b49" font-weight="600">
+<text x="140" y="124">Train and export</text><text x="420" y="124">Register the model</text><text x="700" y="124">Deploy the endpoint</text><text x="980" y="124">Call the API</text>
+<g font-size="16" font-weight="400" fill="#695c88"><text x="140" y="151">Shared Filesystem</text><text x="420" y="151">Models</text><text x="700" y="151">Model Instances</text><text x="980" y="151">Agent API</text></g></g></svg>
